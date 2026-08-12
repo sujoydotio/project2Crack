@@ -1,0 +1,290 @@
+
+/* =========================
+   RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* =========================
+   PAGE
+========================= */
+
+.create-post-section {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+
+  padding: 30px 20px;
+}
+
+
+/* =========================
+   FORM BOX
+========================= */
+
+.form.box {
+  width: 450px;
+  max-width: 100%;
+
+  background: #ffffff;
+
+  padding: 35px;
+
+  border-radius: 16px;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+.create-post-heading {
+  color: black;
+
+  text-align: center;
+
+  font-size: 30px;
+  font-weight: 700;
+
+  margin-bottom: 30px;
+}
+
+
+/* =========================
+   FORM GROUPS
+========================= */
+
+.imageFile,
+.textFile1,
+.textFile2 {
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+
+  margin-bottom: 22px;
+
+  color: #1f2937;
+
+  font-size: 15px;
+  font-weight: 600;
+}
+
+
+/* =========================
+   FILE INPUT
+========================= */
+
+.imageFile input[type="file"] {
+  width: 100%;
+
+  padding: 10px;
+
+  border: 1px solid #d1d5db;
+
+  border-radius: 8px;
+
+  background: #f9fafb;
+
+  color: #374151;
+
+  font-size: 14px;
+
+  cursor: pointer;
+}
+
+
+/* =========================
+   TEXT INPUT
+========================= */
+
+.textFile1 input,
+.textFile2 input {
+  width: 100%;
+
+  height: 46px;
+
+  padding: 0 13px;
+
+  border: 1px solid #d1d5db;
+
+  border-radius: 8px;
+
+  outline: none;
+
+  background: #f9fafb;
+
+  color: #111827;
+
+  font-size: 15px;
+
+  transition: 0.2s ease;
+}
+
+
+/* Input focus */
+
+.textFile1 input:focus,
+.textFile2 input:focus {
+  border-color: #4f46e5;
+
+  background: #ffffff;
+
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+}
+
+
+/* =========================
+   UPLOAD MESSAGE
+========================= */
+
+.upload-message {
+  width: 100%;
+
+  margin-bottom: 20px;
+
+  padding: 12px 15px;
+
+  border-radius: 8px;
+
+  background: #eef2ff;
+
+  border: 1px solid #c7d2fe;
+
+  color: #4338ca;
+
+  font-size: 13px;
+
+  line-height: 1.5;
+
+  text-align: center;
+}
+
+
+/* =========================
+   SUBMIT BUTTON
+========================= */
+
+.form.box button {
+  width: 100%;
+
+  height: 48px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #4f46e5;
+
+  color: #ffffff;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+
+/* Button hover */
+
+.form.box button:hover:not(:disabled) {
+  background: #4338ca;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 5px 15px rgba(67, 56, 202, 0.3);
+}
+
+
+/* Button active */
+
+.form.box button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+
+/* Disabled button */
+
+.form.box button:disabled {
+  background: #9ca3af;
+
+  cursor: not-allowed;
+
+  transform: none;
+
+  box-shadow: none;
+}
+
+
+/* =========================
+   DISABLED INPUTS
+========================= */
+
+.form.box input:disabled {
+  background: #e5e7eb;
+
+  cursor: not-allowed;
+
+  opacity: 0.7;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+  .create-post-section {
+    padding: 20px 15px;
+  }
+
+  .form.box {
+    width: 100%;
+
+    padding: 25px 20px;
+  }
+
+  .create-post-heading {
+    font-size: 26px;
+
+    margin-bottom: 25px;
+  }
+}
+
+
+/* =========================
+   VERY SMALL SCREEN
+========================= */
+
+@media (max-width: 380px) {
+
+  .form.box {
+    padding: 20px 15px;
+  }
+
+  .create-post-heading {
+    font-size: 24px;
+  }
+
+  .imageFile,
+  .textFile1,
+  .textFile2 {
+    font-size: 14px;
+  }
+}
+

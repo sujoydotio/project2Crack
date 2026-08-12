@@ -1,0 +1,267 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Main container */
+.feed {
+  min-height: 100vh;
+  padding: 30px 20px;
+}
+
+/* Top buttons */
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.submit {
+  border: none;
+  padding: 11px 22px;
+  border-radius: 8px;
+
+  background: #4f46e5;
+  color: white;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.submit:hover {
+  transform: translateY(-2px);
+}
+
+/* Active/inactive button */
+.submit.gray {
+  background: #aaa;
+}
+
+/* Logout */
+.logout {
+  position: absolute;
+  top: 25px;
+  right: 30px;
+}
+
+.logout .submit {
+  background: #e53935;
+}
+
+/* Heading */
+.heading {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+
+  margin: 30px 0;
+  color: white;
+}
+
+/* Posts container */
+.card {
+  width: 100%;
+  max-width: 900px;
+
+  margin: 0 auto;
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+/* ========================= */
+/* USER POST */
+/* ========================= */
+
+.imagePost {
+  width: 350px;
+
+  background: white;
+
+  border-radius: 15px;
+
+  padding: 18px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+
+  transition: 0.2s;
+}
+
+.imagePost:hover {
+  transform: translateY(-4px);
+}
+
+/* User post image */
+.imagePost .image {
+  width: 100%;
+  height: 220px;
+
+  overflow: hidden;
+
+  border-radius: 10px;
+}
+
+.imagePost .image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+/* User post title */
+.title1 {
+  margin-top: 15px;
+
+  font-size: 20px;
+  font-weight: 700;
+
+  color: #222;
+}
+
+/* Description */
+.description {
+  margin-top: 8px;
+
+  font-size: 15px;
+  line-height: 1.5;
+
+  color: #666;
+}
+
+/* ========================= */
+/* ARTIST POST */
+/* ========================= */
+
+.musicPost {
+  width: 350px;
+
+  background: white;
+
+  border-radius: 15px;
+
+  padding: 18px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+
+  transition: 0.2s;
+}
+
+.musicPost:hover {
+  transform: translateY(-4px);
+}
+
+/* Artist image */
+.musicPost .image {
+  width: 100%;
+  height: 220px;
+
+  overflow: hidden;
+
+  border-radius: 10px;
+}
+
+.musicPost .image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+/* Music player */
+.music {
+  width: 100%;
+  margin-top: 15px;
+}
+
+.music audio {
+  width: 100%;
+}
+
+/* Artist title */
+.title2 {
+  margin-top: 15px;
+
+  font-size: 20px;
+  font-weight: 700;
+
+  color: #222;
+}
+
+/* ========================= */
+/* EDIT / DELETE ICONS */
+/* ========================= */
+
+.icons {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+
+  gap: 15px;
+
+  margin-top: 18px;
+}
+
+.icons img {
+  width: 22px;
+  height: 22px;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.icons img:hover {
+  transform: scale(1.15);
+}
+
+/* No posts message */
+.card > p {
+  text-align: center;
+
+  font-size: 17px;
+  color: #777;
+}
+
+/* ========================= */
+/* MOBILE */
+/* ========================= */
+
+@media (max-width: 600px) {
+
+  .feed {
+    padding: 25px 15px;
+  }
+
+  .btn {
+    margin-top: 50px;
+  }
+
+  .logout {
+    top: 15px;
+    right: 15px;
+  }
+
+  .heading {
+    font-size: 24px;
+  }
+
+  .imagePost,
+  .musicPost {
+    width: 100%;
+    max-width: 400px;
+  }
+
+}
+
